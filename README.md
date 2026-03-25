@@ -3,8 +3,8 @@
 ## Run
 
 ```bash
-cd E:\workspace\workspace_cover\java-hello-world-demo
+cd /workspace
 mvn -q -DskipTests package
-java -cp target\classes demo.Main
+java -cp target/classes demo.Main
 ```
 
